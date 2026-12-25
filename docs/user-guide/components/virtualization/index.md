@@ -22,6 +22,12 @@ Configure host CPU topology, task groups, and VMs, and generate boot parameters,
 
 </GridCard>
 
+<GridCard title="KVM OTA Solution" to="/development-stack/components/virtualization/kvm_OTA_solution/">
+
+Add over-the-air updates to a KVM robotics system with RAUC A/B host slots and incremental guest images.
+
+</GridCard>
+
 <GridCard title="Canonical Workshop Environments" to="/development-stack/components/virtualization/workshops/">
 
 Run Robotics AI Suite components in containers with the host's GPU, NPU, cameras and desktop, on ROS 2 Jazzy and Humble side by side.
